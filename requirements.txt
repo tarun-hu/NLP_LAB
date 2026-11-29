@@ -1,0 +1,19 @@
+# NLP_LAB Dependencies
+torch
+transformers
+sentence-transformers
+faiss-cpu
+pymupdf
+scikit-learn
+nltk
+joblib
+streamlit
+pandas
+numpy
+matplotlib
+seaborn
+pytest
+datasets
+requests
+tqdm
+plotly

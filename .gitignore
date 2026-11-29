@@ -1,0 +1,29 @@
+# Virtual Environment
+.venv/
+venv/
+ENV/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.pytest_cache/
+
+# Large Model weights & Checkpoints (except serialized lightweight joblib artifacts)
+*.bin
+*.pt
+*.safetensors
+
+# Streamlit
+.streamlit/
+
+# OS specific
+.DS_Store
+Thumbs.db
+
+# Large Datasets (auto-downloaded via python download_datasets.py)
+sentiment_analyzer/data/*.csv
+documind/data/squad_v2/
+*.arrow

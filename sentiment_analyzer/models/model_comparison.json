@@ -1,0 +1,208 @@
+{
+  "dataset_records": 49582,
+  "split_sizes": {
+    "train": 34707,
+    "val": 7437,
+    "test": 7438
+  },
+  "best_model_key": "linear_svm_tfidf",
+  "best_model_name": "Linear SVM (TF-IDF)",
+  "models": {
+    "naive_bayes_bow": {
+      "name": "Naive Bayes (BoW)",
+      "model_type": "naive_bayes",
+      "feature_type": "bow",
+      "train_time_sec": 14.997,
+      "val_accuracy": 0.8615,
+      "val_f1": 0.863,
+      "test_accuracy": 0.8685,
+      "test_precision": 0.8647,
+      "test_recall": 0.8749,
+      "test_f1": 0.8698,
+      "test_confusion_matrix": [
+        [
+          3194,
+          511
+        ],
+        [
+          467,
+          3266
+        ]
+      ],
+      "classification_report": {
+        "negative": {
+          "precision": 0.8724392242556679,
+          "recall": 0.8620782726045884,
+          "f1-score": 0.867227803421124,
+          "support": 3705.0
+        },
+        "positive": {
+          "precision": 0.8647074397670108,
+          "recall": 0.8748995446021967,
+          "f1-score": 0.8697736351531291,
+          "support": 3733.0
+        },
+        "accuracy": 0.8685130411400914,
+        "macro avg": {
+          "precision": 0.8685733320113393,
+          "recall": 0.8684889086033925,
+          "f1-score": 0.8685007192871266,
+          "support": 7438.0
+        },
+        "weighted avg": {
+          "precision": 0.8685587790424174,
+          "recall": 0.8685130411400914,
+          "f1-score": 0.8685055111188351,
+          "support": 7438.0
+        }
+      }
+    },
+    "naive_bayes_tfidf": {
+      "name": "Naive Bayes (TF-IDF)",
+      "model_type": "naive_bayes",
+      "feature_type": "tfidf",
+      "train_time_sec": 16.033,
+      "val_accuracy": 0.8729,
+      "val_f1": 0.8754,
+      "test_accuracy": 0.8767,
+      "test_precision": 0.8648,
+      "test_recall": 0.8942,
+      "test_f1": 0.8792,
+      "test_confusion_matrix": [
+        [
+          3183,
+          522
+        ],
+        [
+          395,
+          3338
+        ]
+      ],
+      "classification_report": {
+        "negative": {
+          "precision": 0.8896031302403578,
+          "recall": 0.8591093117408907,
+          "f1-score": 0.8740903473843197,
+          "support": 3705.0
+        },
+        "positive": {
+          "precision": 0.8647668393782384,
+          "recall": 0.8941869809804447,
+          "f1-score": 0.879230870538654,
+          "support": 3733.0
+        },
+        "accuracy": 0.8767141704759344,
+        "macro avg": {
+          "precision": 0.8771849848092981,
+          "recall": 0.8766481463606677,
+          "f1-score": 0.8766606089614868,
+          "support": 7438.0
+        },
+        "weighted avg": {
+          "precision": 0.8771382372868365,
+          "recall": 0.8767141704759344,
+          "f1-score": 0.8766702845899031,
+          "support": 7438.0
+        }
+      }
+    },
+    "logistic_regression_tfidf": {
+      "name": "Logistic Regression (TF-IDF)",
+      "model_type": "logistic_regression",
+      "feature_type": "tfidf",
+      "train_time_sec": 15.712,
+      "val_accuracy": 0.8928,
+      "val_f1": 0.8954,
+      "test_accuracy": 0.9004,
+      "test_precision": 0.8906,
+      "test_recall": 0.9137,
+      "test_f1": 0.902,
+      "test_confusion_matrix": [
+        [
+          3286,
+          419
+        ],
+        [
+          322,
+          3411
+        ]
+      ],
+      "classification_report": {
+        "negative": {
+          "precision": 0.9107538802660754,
+          "recall": 0.8869095816464238,
+          "f1-score": 0.8986735949678655,
+          "support": 3705.0
+        },
+        "positive": {
+          "precision": 0.8906005221932115,
+          "recall": 0.9137422984195017,
+          "f1-score": 0.9020230067433558,
+          "support": 3733.0
+        },
+        "accuracy": 0.9003764452809895,
+        "macro avg": {
+          "precision": 0.9006772012296435,
+          "recall": 0.9003259400329627,
+          "f1-score": 0.9003483008556106,
+          "support": 7438.0
+        },
+        "weighted avg": {
+          "precision": 0.9006392680469303,
+          "recall": 0.9003764452809895,
+          "f1-score": 0.9003546052068955,
+          "support": 7438.0
+        }
+      }
+    },
+    "linear_svm_tfidf": {
+      "name": "Linear SVM (TF-IDF)",
+      "model_type": "linear_svm",
+      "feature_type": "tfidf",
+      "train_time_sec": 16.79,
+      "val_accuracy": 0.8966,
+      "val_f1": 0.8984,
+      "test_accuracy": 0.9032,
+      "test_precision": 0.9006,
+      "test_recall": 0.9073,
+      "test_f1": 0.9039,
+      "test_confusion_matrix": [
+        [
+          3331,
+          374
+        ],
+        [
+          346,
+          3387
+        ]
+      ],
+      "classification_report": {
+        "negative": {
+          "precision": 0.9059015501767745,
+          "recall": 0.899055330634278,
+          "f1-score": 0.9024654565158494,
+          "support": 3705.0
+        },
+        "positive": {
+          "precision": 0.9005583621377293,
+          "recall": 0.9073131529600857,
+          "f1-score": 0.9039231385108086,
+          "support": 3733.0
+        },
+        "accuracy": 0.9031997848884109,
+        "macro avg": {
+          "precision": 0.9032299561572519,
+          "recall": 0.9031842417971818,
+          "f1-score": 0.903194297513329,
+          "support": 7438.0
+        },
+        "weighted avg": {
+          "precision": 0.9032198990676382,
+          "recall": 0.9031997848884109,
+          "f1-score": 0.90319704120087,
+          "support": 7438.0
+        }
+      }
+    }
+  }
+}
